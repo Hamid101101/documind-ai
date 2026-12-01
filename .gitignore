@@ -21,3 +21,6 @@ scripts/*.txt
 evaluation/datasets/*
 evaluation/datasets/processed/*.json
 evaluation/reports/*
+
+# Generated RAGAS testset cache (regenerate with scripts/generate_ragas_testset.py)
+tests/integration/testsets/*.json
